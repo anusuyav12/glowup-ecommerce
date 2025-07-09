@@ -1,0 +1,130 @@
+[
+    {
+        "id":1,
+        "image":"/Images/product-1-1.webp",
+        "secondImage":"/Images/product-1-2.webp",
+        "Productname":"Shield Conditioner",
+        "price":"Rs.1500",
+        "tag":"New"
+    },
+    {
+        "id":2,
+        "image":"/Images/product-2-1.webp",
+        "secondImage":"/Images/product-2-2.webp",
+        "Productname":"Facial Oil",
+        "price":"Rs.750",
+        "oldprice":"Rs.1000",
+        "tag":"Sale"
+    },
+    {
+        "id":3,
+        "image":"/Images/product-3-1.webp",
+        "secondImage":"/Images/product-3-2.webp",
+        "Productname":"Enriched Hand & Body Wash",
+        "price":"Rs.1200",
+        "tag":"New"
+    },
+    {
+        "id":4,
+        "image":"/Images/product-4-1.webp",
+        "secondImage":"/Images/product-4-2.webp",
+        "Productname":"Sheild Shampoo",
+        "price":"Rs.1100",
+        "oldprice":"Rs.1600",
+        "tag":"Sale"
+    },
+    {
+        "id":5,
+        "image":"/Images/product-5-1.webp",
+        "secondImage":"/Images/product-5-2.jpg",
+        "Productname":"Enriched Hand Wash",
+        "price":"Rs.600",
+        "oldprice":"1000",
+        "tag":"Sale"
+    },
+    {
+        "id":6,
+        "image":"/Images/product-6-1.webp",
+        "secondImage":"/Images/product-6-2.webp",
+        "Productname":"Enriched Duo",
+        "price":"Rs.1500"
+    },
+    {
+        "id":7,
+        "image":"/Images/product-7-1.webp",
+        "secondImage":"/Images/product-7-2.webp",
+        "Productname":"Shield Spray",
+        "price":"Rs.1600"
+    },
+    {
+        "id":8,
+        "image":"/Images/product-8-1.webp",
+        "secondImage":"/Images/product-8-2.webp",
+        "Productname":"Nourishing Eye Cream",
+        "price":"Rs.500"
+    },
+    {
+        "id":9,
+        "image":"/Images/product-9-1.webp",
+        "secondImage":"/Images/product-9-2.webp",
+        "Productname":"Nourishing Moisture Mask",
+        "price":"Rs.1800"
+    },
+    {
+        "id":10,
+        "image":"/Images/product-10-1.webp",
+        "secondImage":"/Images/product-10-2.webp",
+        "Productname":"Moistueinzing Polishing Treatment",
+        "price":"Rs.2000",
+        "oldprice":"Rs.2500",
+        "tag":"Sale"
+    },
+    {
+        "id":11,
+        "image":"/Images/product-11-1.webp",
+        "secondImage":"/Images/product-11-2.webp",
+        "Productname":"Scalp Moisturizing Cream",
+        "price":"Rs.900"
+    },
+    {
+        "id":12,
+        "image":"/Images/product-12-1.webp",
+        "secondImage":"/Images/product-12-2.webp",
+        "Productname":"Natural Coconut Cleansing Oil",
+        "price":"Rs.1200"
+    },
+    {
+        "id":13,
+        "image":"/Images/product-13-1.webp",
+        "secondImage":"/Images/product-13-2.webp",
+        "Productname":"Sideway Travel Case Set",
+        "price":"Rs.500"
+    },
+    {
+        "id":14,
+        "image":"/Images/product-14-1.webp",
+        "secondImage":"/Images/product-14-2.webp",
+        "Productname":"Untangling Comb",
+        "price":"Rs.2400",
+        "oldprice":"2900",
+        "tag":"Sale"
+    },
+    {
+        "id":15,
+        "image":"/Images/product-15-1.webp",
+        "secondImage":"/Images/product-15-2.webp",
+        "Productname":"Vacation Travel case Set",
+        "price":"Rs.1600",
+        "oldprice":"2000",
+        "tag":"Sale"
+    },
+    {
+        "id":16,
+        "image":"/Images/product-16-1.webp",
+        "secondImage":"/Images/product-16-2.webp",
+        "Productname":"Vaulted Mirror",
+        "price":"Rs.800",
+        "oldprice":"1200",
+        "tag":"Sale"
+    }
+]
